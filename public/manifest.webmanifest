@@ -1,0 +1,26 @@
+{
+    "name": "E-Bengkel DPRD Kota Surabaya",
+    "short_name": "E-Bengkel",
+    "description": "Tracking pemeliharaan kendaraan dinas, kontrol kuota servis, dan arsip bukti kerja Sekretariat DPRD Kota Surabaya.",
+    "start_url": "/dashboard",
+    "scope": "/",
+    "display": "standalone",
+    "orientation": "portrait-primary",
+    "background_color": "#000000",
+    "theme_color": "#000000",
+    "lang": "id",
+    "icons": [
+        {
+            "src": "/icons/icon-192.svg",
+            "sizes": "192x192",
+            "type": "image/svg+xml",
+            "purpose": "any"
+        },
+        {
+            "src": "/icons/icon-192.svg",
+            "sizes": "512x512",
+            "type": "image/svg+xml",
+            "purpose": "maskable"
+        }
+    ]
+}

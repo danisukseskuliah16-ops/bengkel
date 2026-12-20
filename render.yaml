@@ -1,0 +1,40 @@
+services:
+    - type: web
+      name: e-bengkel-dprd-surabaya
+      runtime: image
+      plan: free
+      region: singapore
+      image:
+          url: ghcr.io/GANTI_USERNAME/GANTI_REPO:latest
+      healthCheckPath: /up
+      envVars:
+          - key: APP_NAME
+            value: E-Bengkel DPRD Surabaya
+          - key: APP_ENV
+            value: production
+          - key: APP_DEBUG
+            value: 'false'
+          - key: APP_KEY
+            sync: false
+          - key: APP_URL
+            sync: false
+          - key: DB_CONNECTION
+            value: postgres
+          - key: DATABASE_URL
+            sync: false
+          - key: SESSION_DRIVER
+            value: database
+          - key: CACHE_STORE
+            value: database
+          - key: QUEUE_CONNECTION
+            value: sync
+          - key: INERTIA_SSR
+            value: 'false'
+          - key: SEED_DEFAULT_PASSWORD
+            sync: false
+          - key: SUPABASE_URL
+            sync: false
+          - key: SUPABASE_SERVICE_ROLE_KEY
+            sync: false
+          - key: SUPABASE_BUCKET
+            value: evidences

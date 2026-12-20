@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192" role="img" aria-label="E-Bengkel">
+  <defs>
+    <linearGradient id="eb-purple" x1="36" y1="30" x2="156" y2="162" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#C084FC"/>
+      <stop offset="50%" stop-color="#7C3AED"/>
+      <stop offset="100%" stop-color="#4F46E5"/>
+    </linearGradient>
+  </defs>
+  <rect width="192" height="192" rx="44" fill="#13172A"/>
+  <path
+    d="M96 24C98.4 61.2 124.8 87.6 162 90C124.8 92.4 98.4 118.8 96 156C93.6 118.8 67.2 92.4 30 90C67.2 87.6 93.6 61.2 96 24Z"
+    transform="translate(0 6)"
+    fill="url(#eb-purple)"
+  />
+</svg>

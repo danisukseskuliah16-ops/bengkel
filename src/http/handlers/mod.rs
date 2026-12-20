@@ -1,0 +1,12 @@
+pub mod dashboard;
+pub mod service_evidences;
+pub mod service_items;
+pub mod service_request_statuses;
+pub mod service_requests;
+pub mod service_signatures;
+pub mod sessions;
+pub mod users;
+pub mod vehicle_quotas;
+pub mod vehicles;
+pub mod welcome;
+pub mod workshops;
